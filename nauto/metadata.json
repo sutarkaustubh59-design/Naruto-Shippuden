@@ -1,0 +1,6 @@
+{
+  "name": "SHINOBI STUDIO",
+  "description": "An anime-inspired creative design studio for posters, wallpapers, templates, typography, character palettes, and AI-assisted artwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
